@@ -1,0 +1,20 @@
+.list {
+  list-style-type: disc; 
+  padding-left: 20px;
+  margin: 0;
+}
+
+.item {
+  margin-bottom: 8px;
+}
+
+.link {
+  color: #0000ee;
+  text-decoration: underline;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.link:hover {
+  text-decoration: none;
+}

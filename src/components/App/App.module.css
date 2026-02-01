@@ -1,0 +1,6 @@
+/* src/components/App/App.module.css */
+.container {
+  max-width: 960px; /* İçerik genişliği */
+  margin: 0 auto;   /* Sayfayı ortalar */
+  padding: 0 16px;  /* Mobilde kenarlara yapışmaması için boşluk */
+}
